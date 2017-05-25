@@ -1,9 +1,9 @@
-##Superadmin
+ ##Superadmin
 
 * can Ban user accounts
 * can edit user info
 
-##Admin
+ ##Admin
 
 * can ban user accounts
 
