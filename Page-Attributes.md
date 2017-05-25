@@ -2,6 +2,6 @@
 
 **production** - can be listed as a production credit
 
-**can have members** - can have other individuals connected to this page
+**can have members** - can have other pages connected to this page
 
-**can be a show** - A Repeatable Show or Event
+**can be a show** - A Repeatable Show or Major Event
